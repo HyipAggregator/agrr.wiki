@@ -1,0 +1,1 @@
+1. Create full implementation of http://monhyip.net/
